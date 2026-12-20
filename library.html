@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library — HARNESS</title>
+<meta name="description" content="A curated shelf of 40 courses, papers, books, guides, and tools for advanced AI learning, with format filters and instant search.">
+<meta name="theme-color" content="#f3f0e7" id="themeColor">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Library — HARNESS">
+<meta property="og:description" content="A curated shelf of 40 courses, papers, books, guides, and tools for advanced AI learning, with format filters and instant search.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HARNESS">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var s=JSON.parse(localStorage.getItem("harness-ai-v2")||"{}");if(s.theme==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/data.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body data-page="library">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+<a class="brand" href="index.html" aria-label="Harness home">
+<span class="logo" aria-hidden="true">H</span>
+<span class="brand-name">Harness<small>Advanced AI learning</small></span>
+</a>
+<nav class="site-nav" aria-label="Primary">
+<a href="method.html">Method</a>
+<a href="curriculum.html">Curriculum</a>
+<a href="capstone.html">Capstone</a>
+<a href="library.html" aria-current="page">Library</a>
+<a href="notebook.html">Notebook</a>
+</nav>
+<div class="header-actions">
+<button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.4A8.5 8.5 0 0 1 10.6 3.5a8.5 8.5 0 1 0 9.9 9.9Z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+</button>
+<a class="progress-link" id="progressLink" href="notebook.html" aria-label="Lesson progress: 0 of 36 lessons complete" title="0 of 36 lessons complete">
+<span class="progress-ring" id="progressRing" aria-hidden="true"></span>
+<span class="progress-label" id="progressLabel">0 / 36</span>
+</a>
+</div>
+</header>
+<main id="main">
+<section class="page-head">
+<div class="wrap">
+<p class="eyebrow">Library · 40 curated sources</p>
+<h1>A short shelf, <em>not a firehose.</em></h1>
+<p class="page-lede">Forty sources worth your attention—papers, courses, books, field guides, and tools chosen to connect theory to shipped systems. Pick one. Read it properly. Then build something small with it.</p>
+<p class="page-meta">
+<span>Courses · Papers · Books · Guides · Tools</span><span class="dot"></span>
+<span>Filter by format</span><span class="dot"></span>
+<span>Search a topic or author</span>
+</p>
+</div>
+</section>
+
+<section class="section alt" id="shelf">
+<div class="wrap">
+<div class="library-controls">
+<div class="chips" id="typeFilters" role="group" aria-label="Filter sources by format">
+<button class="chip" type="button" data-filter="All" aria-pressed="true">All <span class="count">40</span></button>
+<button class="chip" type="button" data-filter="Course" aria-pressed="false">Course <span class="count">5</span></button>
+<button class="chip" type="button" data-filter="Paper" aria-pressed="false">Paper <span class="count">17</span></button>
+<button class="chip" type="button" data-filter="Book" aria-pressed="false">Book <span class="count">6</span></button>
+<button class="chip" type="button" data-filter="Guide" aria-pressed="false">Guide <span class="count">7</span></button>
+<button class="chip" type="button" data-filter="Tool" aria-pressed="false">Tool <span class="count">5</span></button>
+</div>
+<label class="search-field">
+<span aria-hidden="true">⌕</span>
+<input id="librarySearch" type="search" placeholder="Filter by title, topic, or author…" aria-label="Filter sources">
+</label>
+</div>
+
+<p class="results-count" id="resultCount" aria-live="polite">Showing all 40 sources</p>
+
+<div class="resource-grid" id="resourceGrid">
+<article class="resource-card" data-type="Course" data-search="course neural networks: zero to hero andrej karpathy build a gpt from scratch, then make it fast. the clearest bridge from transformer theory to working code. foundations llm internals">
+<div class="resource-top">
+<span class="type-badge" data-type="Course">Course</span>
+<span class="resource-time">12h</span>
+</div>
+<h3 class="resource-title">Neural Networks: Zero to Hero</h3>
+<p class="resource-source">Andrej Karpathy</p>
+<p class="resource-desc">Build a GPT from scratch, then make it fast. The clearest bridge from transformer theory to working code.</p>
+<div class="resource-tags"><span class="tag">Foundations</span><span class="tag">LLM internals</span></div>
+<a class="resource-link" href="https://karpathy.ai/zero-to-hero.html" target="_blank" rel="noopener noreferrer" aria-label="Open source: Neural Networks: Zero to Hero (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Course" data-search="course stanford cs336: language modeling from scratch stanford a rigorous, code-first course on building language models end to end—tokenizers, kernels, scaling, and inference. foundations systems">
+<div class="resource-top">
+<span class="type-badge" data-type="Course">Course</span>
+<span class="resource-time">30h</span>
+</div>
+<h3 class="resource-title">Stanford CS336: Language Modeling from Scratch</h3>
+<p class="resource-source">Stanford</p>
+<p class="resource-desc">A rigorous, code-first course on building language models end to end—tokenizers, kernels, scaling, and inference.</p>
+<div class="resource-tags"><span class="tag">Foundations</span><span class="tag">Systems</span></div>
+<a class="resource-link" href="https://cs336.stanford.edu/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Stanford CS336: Language Modeling from Scratch (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Course" data-search="course stanford cs224n: nlp with deep learning stanford the modern nlp canon: attention, transformers, retrieval, and the ideas that led to today&#39;s models. nlp deep learning">
+<div class="resource-top">
+<span class="type-badge" data-type="Course">Course</span>
+<span class="resource-time">40h</span>
+</div>
+<h3 class="resource-title">Stanford CS224N: NLP with Deep Learning</h3>
+<p class="resource-source">Stanford</p>
+<p class="resource-desc">The modern NLP canon: attention, transformers, retrieval, and the ideas that led to today&#39;s models.</p>
+<div class="resource-tags"><span class="tag">NLP</span><span class="tag">Deep learning</span></div>
+<a class="resource-link" href="https://web.stanford.edu/class/cs224n/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Stanford CS224N: NLP with Deep Learning (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Course" data-search="course hugging face llm course hugging face hands-on transformers, fine-tuning, and agent basics in runnable notebooks. transformers hands-on">
+<div class="resource-top">
+<span class="type-badge" data-type="Course">Course</span>
+<span class="resource-time">20h</span>
+</div>
+<h3 class="resource-title">Hugging Face LLM Course</h3>
+<p class="resource-source">Hugging Face</p>
+<p class="resource-desc">Hands-on transformers, fine-tuning, and agent basics in runnable notebooks.</p>
+<div class="resource-tags"><span class="tag">Transformers</span><span class="tag">Hands-on</span></div>
+<a class="resource-link" href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener noreferrer" aria-label="Open source: Hugging Face LLM Course (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper attention is all you need vaswani et al. · 2017 the transformer paper. read it once for the architecture, again for the design bets. architecture foundations">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Attention Is All You Need</h3>
+<p class="resource-source">Vaswani et al. · 2017</p>
+<p class="resource-desc">The transformer paper. Read it once for the architecture, again for the design bets.</p>
+<div class="resource-tags"><span class="tag">Architecture</span><span class="tag">Foundations</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer" aria-label="Open source: Attention Is All You Need (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper scaling laws for neural language models kaplan et al. · 2020 why capability trends are predictable—and what that implies for planning compute. scaling training">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">45m</span>
+</div>
+<h3 class="resource-title">Scaling Laws for Neural Language Models</h3>
+<p class="resource-source">Kaplan et al. · 2020</p>
+<p class="resource-desc">Why capability trends are predictable—and what that implies for planning compute.</p>
+<div class="resource-tags"><span class="tag">Scaling</span><span class="tag">Training</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2001.08361" target="_blank" rel="noopener noreferrer" aria-label="Open source: Scaling Laws for Neural Language Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper training compute-optimal large language models hoffmann et al. · 2022 the compute-optimal result: most models were badly under-trained. read for the method as much as the finding. scaling training">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">60m</span>
+</div>
+<h3 class="resource-title">Training Compute-Optimal Large Language Models</h3>
+<p class="resource-source">Hoffmann et al. · 2022</p>
+<p class="resource-desc">The compute-optimal result: most models were badly under-trained. Read for the method as much as the finding.</p>
+<div class="resource-tags"><span class="tag">Scaling</span><span class="tag">Training</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2203.15556" target="_blank" rel="noopener noreferrer" aria-label="Open source: Training Compute-Optimal Large Language Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper retrieval-augmented generation for knowledge-intensive nlp tasks lewis et al. · 2020 the original retrieval-augmented generation formulation: parametric plus non-parametric memory. rag retrieval">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</h3>
+<p class="resource-source">Lewis et al. · 2020</p>
+<p class="resource-desc">The original retrieval-augmented generation formulation: parametric plus non-parametric memory.</p>
+<div class="resource-tags"><span class="tag">RAG</span><span class="tag">Retrieval</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener noreferrer" aria-label="Open source: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper lost in the middle: how language models use long contexts liu et al. · 2023 why stuffing more context can make answers worse, and where to place the evidence that matters. long context rag">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">40m</span>
+</div>
+<h3 class="resource-title">Lost in the Middle: How Language Models Use Long Contexts</h3>
+<p class="resource-source">Liu et al. · 2023</p>
+<p class="resource-desc">Why stuffing more context can make answers worse, and where to place the evidence that matters.</p>
+<div class="resource-tags"><span class="tag">Long context</span><span class="tag">RAG</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2307.03172" target="_blank" rel="noopener noreferrer" aria-label="Open source: Lost in the Middle: How Language Models Use Long Contexts (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper self-rag: learning to retrieve, generate, and critique through self-reflection asai et al. · 2023 a model that learns when to retrieve, and critiques its own generations against retrieved evidence. rag reasoning">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection</h3>
+<p class="resource-source">Asai et al. · 2023</p>
+<p class="resource-desc">A model that learns when to retrieve, and critiques its own generations against retrieved evidence.</p>
+<div class="resource-tags"><span class="tag">RAG</span><span class="tag">Reasoning</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2310.11511" target="_blank" rel="noopener noreferrer" aria-label="Open source: Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper react: synergizing reasoning and acting in language models yao et al. · 2022 the reasoning-and-acting pattern underneath most tool-using agents. agents tool use">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">40m</span>
+</div>
+<h3 class="resource-title">ReAct: Synergizing Reasoning and Acting in Language Models</h3>
+<p class="resource-source">Yao et al. · 2022</p>
+<p class="resource-desc">The reasoning-and-acting pattern underneath most tool-using agents.</p>
+<div class="resource-tags"><span class="tag">Agents</span><span class="tag">Tool use</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer" aria-label="Open source: ReAct: Synergizing Reasoning and Acting in Language Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper reflexion: language agents with verbal reinforcement learning shinn et al. · 2023 how verbal self-feedback improves agents over repeated attempts without updating weights. agents reflection">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">45m</span>
+</div>
+<h3 class="resource-title">Reflexion: Language Agents with Verbal Reinforcement Learning</h3>
+<p class="resource-source">Shinn et al. · 2023</p>
+<p class="resource-desc">How verbal self-feedback improves agents over repeated attempts without updating weights.</p>
+<div class="resource-tags"><span class="tag">Agents</span><span class="tag">Reflection</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2303.11366" target="_blank" rel="noopener noreferrer" aria-label="Open source: Reflexion: Language Agents with Verbal Reinforcement Learning (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper judging llm-as-a-judge with mt-bench and chatbot arena zheng et al. · 2023 the strengths, biases, and agreement rates of using strong models as judges. evals judging">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena</h3>
+<p class="resource-source">Zheng et al. · 2023</p>
+<p class="resource-desc">The strengths, biases, and agreement rates of using strong models as judges.</p>
+<div class="resource-tags"><span class="tag">Evals</span><span class="tag">Judging</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2306.05685" target="_blank" rel="noopener noreferrer" aria-label="Open source: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper lora: low-rank adaptation of large language models hu et al. · 2021 the low-rank adapter method that made cheap fine-tuning the default. fine-tuning peft">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">40m</span>
+</div>
+<h3 class="resource-title">LoRA: Low-Rank Adaptation of Large Language Models</h3>
+<p class="resource-source">Hu et al. · 2021</p>
+<p class="resource-desc">The low-rank adapter method that made cheap fine-tuning the default.</p>
+<div class="resource-tags"><span class="tag">Fine-tuning</span><span class="tag">PEFT</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener noreferrer" aria-label="Open source: LoRA: Low-Rank Adaptation of Large Language Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper direct preference optimization: your language model is secretly a reward model rafailov et al. · 2023 preference tuning without a separate reward model—and what that changes. fine-tuning preferences">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">55m</span>
+</div>
+<h3 class="resource-title">Direct Preference Optimization: Your Language Model is Secretly a Reward Model</h3>
+<p class="resource-source">Rafailov et al. · 2023</p>
+<p class="resource-desc">Preference tuning without a separate reward model—and what that changes.</p>
+<div class="resource-tags"><span class="tag">Fine-tuning</span><span class="tag">Preferences</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2305.18290" target="_blank" rel="noopener noreferrer" aria-label="Open source: Direct Preference Optimization: Your Language Model is Secretly a Reward Model (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper constitutional ai: harmlessness from ai feedback bai et al. · 2022 rlaif and the idea of a written constitution for model behavior. alignment safety">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Constitutional AI: Harmlessness from AI Feedback</h3>
+<p class="resource-source">Bai et al. · 2022</p>
+<p class="resource-desc">RLAIF and the idea of a written constitution for model behavior.</p>
+<div class="resource-tags"><span class="tag">Alignment</span><span class="tag">Safety</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2212.08073" target="_blank" rel="noopener noreferrer" aria-label="Open source: Constitutional AI: Harmlessness from AI Feedback (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper deepseek-r1: incentivizing reasoning capability in llms via reinforcement learning deepseek-ai · 2025 how reasoning can be incentivized with reinforcement learning and distilled into smaller models. reasoning rl">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">65m</span>
+</div>
+<h3 class="resource-title">DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</h3>
+<p class="resource-source">DeepSeek-AI · 2025</p>
+<p class="resource-desc">How reasoning can be incentivized with reinforcement learning and distilled into smaller models.</p>
+<div class="resource-tags"><span class="tag">Reasoning</span><span class="tag">RL</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2501.12948" target="_blank" rel="noopener noreferrer" aria-label="Open source: DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book build a large language model (from scratch) sebastian raschka implement, train, and fine-tune a gpt-style model, one chapter at a time. foundations hands-on">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">15h</span>
+</div>
+<h3 class="resource-title">Build a Large Language Model (From Scratch)</h3>
+<p class="resource-source">Sebastian Raschka</p>
+<p class="resource-desc">Implement, train, and fine-tune a GPT-style model, one chapter at a time.</p>
+<div class="resource-tags"><span class="tag">Foundations</span><span class="tag">Hands-on</span></div>
+<a class="resource-link" href="https://www.manning.com/books/build-a-large-language-model-from-scratch" target="_blank" rel="noopener noreferrer" aria-label="Open source: Build a Large Language Model (From Scratch) (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book ai engineering: building applications with foundation models chip huyen a systems view of building applications on foundation models—from evaluation to operations. systems production">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">14h</span>
+</div>
+<h3 class="resource-title">AI Engineering: Building Applications with Foundation Models</h3>
+<p class="resource-source">Chip Huyen</p>
+<p class="resource-desc">A systems view of building applications on foundation models—from evaluation to operations.</p>
+<div class="resource-tags"><span class="tag">Systems</span><span class="tag">Production</span></div>
+<a class="resource-link" href="https://www.oreilly.com/library/view/ai-engineering/9781098166298/" target="_blank" rel="noopener noreferrer" aria-label="Open source: AI Engineering: Building Applications with Foundation Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book designing machine learning systems chip huyen reliable ml systems from data to deployment—still essential in the llm era. systems reliability">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">18h</span>
+</div>
+<h3 class="resource-title">Designing Machine Learning Systems</h3>
+<p class="resource-source">Chip Huyen</p>
+<p class="resource-desc">Reliable ML systems from data to deployment—still essential in the LLM era.</p>
+<div class="resource-tags"><span class="tag">Systems</span><span class="tag">Reliability</span></div>
+<a class="resource-link" href="https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Designing Machine Learning Systems (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book the alignment problem brian christian the people and ideas behind making models behave as intended. alignment history">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">12h</span>
+</div>
+<h3 class="resource-title">The Alignment Problem</h3>
+<p class="resource-source">Brian Christian</p>
+<p class="resource-desc">The people and ideas behind making models behave as intended.</p>
+<div class="resource-tags"><span class="tag">Alignment</span><span class="tag">History</span></div>
+<a class="resource-link" href="https://brianchristian.org/the-alignment-problem/" target="_blank" rel="noopener noreferrer" aria-label="Open source: The Alignment Problem (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide building effective agents anthropic workflows, agents, and the patterns that earn their complexity. agents patterns">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">20m</span>
+</div>
+<h3 class="resource-title">Building Effective Agents</h3>
+<p class="resource-source">Anthropic</p>
+<p class="resource-desc">Workflows, agents, and the patterns that earn their complexity.</p>
+<div class="resource-tags"><span class="tag">Agents</span><span class="tag">Patterns</span></div>
+<a class="resource-link" href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener noreferrer" aria-label="Open source: Building Effective Agents (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide a practical guide to building agents openai a concise product-and-engineering playbook for designing agent systems. agents product">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">35m</span>
+</div>
+<h3 class="resource-title">A Practical Guide to Building Agents</h3>
+<p class="resource-source">OpenAI</p>
+<p class="resource-desc">A concise product-and-engineering playbook for designing agent systems.</p>
+<div class="resource-tags"><span class="tag">Agents</span><span class="tag">Product</span></div>
+<a class="resource-link" href="https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open source: A Practical Guide to Building Agents (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide contextual retrieval anthropic prepend chunk-level context before embedding; a strong, practical baseline for rag quality. rag retrieval">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">12m</span>
+</div>
+<h3 class="resource-title">Contextual Retrieval</h3>
+<p class="resource-source">Anthropic</p>
+<p class="resource-desc">Prepend chunk-level context before embedding; a strong, practical baseline for RAG quality.</p>
+<div class="resource-tags"><span class="tag">RAG</span><span class="tag">Retrieval</span></div>
+<a class="resource-link" href="https://www.anthropic.com/news/contextual-retrieval" target="_blank" rel="noopener noreferrer" aria-label="Open source: Contextual Retrieval (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide your ai product needs evals hamel husain a practical operating manual for eval-driven development. evals process">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">25m</span>
+</div>
+<h3 class="resource-title">Your AI Product Needs Evals</h3>
+<p class="resource-source">Hamel Husain</p>
+<p class="resource-desc">A practical operating manual for eval-driven development.</p>
+<div class="resource-tags"><span class="tag">Evals</span><span class="tag">Process</span></div>
+<a class="resource-link" href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Your AI Product Needs Evals (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide what we&#39;ve learned from a year of building with llms applied llms hard-won lessons on prompting, retrieval, evals, and shipping from a year of building. production lessons">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">30m</span>
+</div>
+<h3 class="resource-title">What We&#39;ve Learned From a Year of Building with LLMs</h3>
+<p class="resource-source">Applied LLMs</p>
+<p class="resource-desc">Hard-won lessons on prompting, retrieval, evals, and shipping from a year of building.</p>
+<div class="resource-tags"><span class="tag">Production</span><span class="tag">Lessons</span></div>
+<a class="resource-link" href="https://applied-llms.org/" target="_blank" rel="noopener noreferrer" aria-label="Open source: What We&#39;ve Learned From a Year of Building with LLMs (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide owasp top 10 for llm applications owasp the canonical list of llm application risks, with examples and mitigations. security risk">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">30m</span>
+</div>
+<h3 class="resource-title">OWASP Top 10 for LLM Applications</h3>
+<p class="resource-source">OWASP</p>
+<p class="resource-desc">The canonical list of LLM application risks, with examples and mitigations.</p>
+<div class="resource-tags"><span class="tag">Security</span><span class="tag">Risk</span></div>
+<a class="resource-link" href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer" aria-label="Open source: OWASP Top 10 for LLM Applications (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Tool" data-search="tool openai cookbook openai copy-ready patterns for evals, structured outputs, tools, and more. recipes developer">
+<div class="resource-top">
+<span class="type-badge" data-type="Tool">Tool</span>
+<span class="resource-time">updates</span>
+</div>
+<h3 class="resource-title">OpenAI Cookbook</h3>
+<p class="resource-source">OpenAI</p>
+<p class="resource-desc">Copy-ready patterns for evals, structured outputs, tools, and more.</p>
+<div class="resource-tags"><span class="tag">Recipes</span><span class="tag">Developer</span></div>
+<a class="resource-link" href="https://cookbook.openai.com/" target="_blank" rel="noopener noreferrer" aria-label="Open source: OpenAI Cookbook (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Tool" data-search="tool ragas exploding gradients an open-source toolkit for evaluating retrieval-augmented generation pipelines. evals rag">
+<div class="resource-top">
+<span class="type-badge" data-type="Tool">Tool</span>
+<span class="resource-time">docs</span>
+</div>
+<h3 class="resource-title">Ragas</h3>
+<p class="resource-source">Exploding Gradients</p>
+<p class="resource-desc">An open-source toolkit for evaluating retrieval-augmented generation pipelines.</p>
+<div class="resource-tags"><span class="tag">Evals</span><span class="tag">RAG</span></div>
+<a class="resource-link" href="https://docs.ragas.io/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Ragas (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Tool" data-search="tool hugging face peft hugging face parameter-efficient fine-tuning methods, reference implementations, and integration guides. fine-tuning peft">
+<div class="resource-top">
+<span class="type-badge" data-type="Tool">Tool</span>
+<span class="resource-time">docs</span>
+</div>
+<h3 class="resource-title">Hugging Face PEFT</h3>
+<p class="resource-source">Hugging Face</p>
+<p class="resource-desc">Parameter-efficient fine-tuning methods, reference implementations, and integration guides.</p>
+<div class="resource-tags"><span class="tag">Fine-tuning</span><span class="tag">PEFT</span></div>
+<a class="resource-link" href="https://huggingface.co/docs/peft/index" target="_blank" rel="noopener noreferrer" aria-label="Open source: Hugging Face PEFT (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Course" data-search="course practical deep learning for coders fast.ai a top-down path through modern deep learning, from training loops to deployment. deep learning hands-on">
+<div class="resource-top">
+<span class="type-badge" data-type="Course">Course</span>
+<span class="resource-time">30h</span>
+</div>
+<h3 class="resource-title">Practical Deep Learning for Coders</h3>
+<p class="resource-source">fast.ai</p>
+<p class="resource-desc">A top-down path through modern deep learning, from training loops to deployment.</p>
+<div class="resource-tags"><span class="tag">Deep learning</span><span class="tag">Hands-on</span></div>
+<a class="resource-link" href="https://course.fast.ai/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Practical Deep Learning for Coders (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper training language models to follow instructions with human feedback ouyang et al. · 2022 the instructgpt paper: how rlhf turns a raw model into an instruction-following assistant. rlhf alignment">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">55m</span>
+</div>
+<h3 class="resource-title">Training language models to follow instructions with human feedback</h3>
+<p class="resource-source">Ouyang et al. · 2022</p>
+<p class="resource-desc">The InstructGPT paper: how RLHF turns a raw model into an instruction-following assistant.</p>
+<div class="resource-tags"><span class="tag">RLHF</span><span class="tag">Alignment</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2203.02155" target="_blank" rel="noopener noreferrer" aria-label="Open source: Training language models to follow instructions with human feedback (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper chain-of-thought prompting elicits reasoning in large language models wei et al. · 2022 why intermediate reasoning steps unlock multi-step tasks—and where the evidence is weaker than the hype. reasoning prompting">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">40m</span>
+</div>
+<h3 class="resource-title">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</h3>
+<p class="resource-source">Wei et al. · 2022</p>
+<p class="resource-desc">Why intermediate reasoning steps unlock multi-step tasks—and where the evidence is weaker than the hype.</p>
+<div class="resource-tags"><span class="tag">Reasoning</span><span class="tag">Prompting</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2201.11903" target="_blank" rel="noopener noreferrer" aria-label="Open source: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper let’s verify step by step lightman et al. · 2023 process supervision versus outcome supervision for reasoning, with a clear look at verifier tradeoffs. reasoning evals">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">50m</span>
+</div>
+<h3 class="resource-title">Let’s Verify Step by Step</h3>
+<p class="resource-source">Lightman et al. · 2023</p>
+<p class="resource-desc">Process supervision versus outcome supervision for reasoning, with a clear look at verifier tradeoffs.</p>
+<div class="resource-tags"><span class="tag">Reasoning</span><span class="tag">Evals</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2305.20050" target="_blank" rel="noopener noreferrer" aria-label="Open source: Let’s Verify Step by Step (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Paper" data-search="paper flashattention: fast and memory-efficient exact attention with io-awareness dao et al. · 2022 the io-aware kernel work that changed the cost profile of long-context attention. inference systems">
+<div class="resource-top">
+<span class="type-badge" data-type="Paper">Paper</span>
+<span class="resource-time">55m</span>
+</div>
+<h3 class="resource-title">FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness</h3>
+<p class="resource-source">Dao et al. · 2022</p>
+<p class="resource-desc">The IO-aware kernel work that changed the cost profile of long-context attention.</p>
+<div class="resource-tags"><span class="tag">Inference</span><span class="tag">Systems</span></div>
+<a class="resource-link" href="https://arxiv.org/abs/2205.14135" target="_blank" rel="noopener noreferrer" aria-label="Open source: FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book reinforcement learning: an introduction sutton &amp; barto the canonical text for the rl foundations behind rlhf and learning from feedback. rl foundations">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">free online</span>
+</div>
+<h3 class="resource-title">Reinforcement Learning: An Introduction</h3>
+<p class="resource-source">Sutton &amp; Barto</p>
+<p class="resource-desc">The canonical text for the RL foundations behind RLHF and learning from feedback.</p>
+<div class="resource-tags"><span class="tag">RL</span><span class="tag">Foundations</span></div>
+<a class="resource-link" href="http://incompleteideas.net/book/the-book-2nd.html" target="_blank" rel="noopener noreferrer" aria-label="Open source: Reinforcement Learning: An Introduction (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Book" data-search="book deep learning goodfellow, bengio &amp; courville the deep learning reference: optimization, regularization, sequence models, and the math beneath. deep learning foundations">
+<div class="resource-top">
+<span class="type-badge" data-type="Book">Book</span>
+<span class="resource-time">free online</span>
+</div>
+<h3 class="resource-title">Deep Learning</h3>
+<p class="resource-source">Goodfellow, Bengio &amp; Courville</p>
+<p class="resource-desc">The deep learning reference: optimization, regularization, sequence models, and the math beneath.</p>
+<div class="resource-tags"><span class="tag">Deep learning</span><span class="tag">Foundations</span></div>
+<a class="resource-link" href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer" aria-label="Open source: Deep Learning (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Guide" data-search="guide nist ai risk management framework nist a practical framework for governing risk: map, measure, manage, and govern. governance risk">
+<div class="resource-top">
+<span class="type-badge" data-type="Guide">Guide</span>
+<span class="resource-time">framework</span>
+</div>
+<h3 class="resource-title">NIST AI Risk Management Framework</h3>
+<p class="resource-source">NIST</p>
+<p class="resource-desc">A practical framework for governing risk: map, measure, manage, and govern.</p>
+<div class="resource-tags"><span class="tag">Governance</span><span class="tag">Risk</span></div>
+<a class="resource-link" href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer" aria-label="Open source: NIST AI Risk Management Framework (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Tool" data-search="tool openai evals openai an open-source framework for writing and running evals, with a registry of examples. evals open source">
+<div class="resource-top">
+<span class="type-badge" data-type="Tool">Tool</span>
+<span class="resource-time">repo</span>
+</div>
+<h3 class="resource-title">OpenAI Evals</h3>
+<p class="resource-source">OpenAI</p>
+<p class="resource-desc">An open-source framework for writing and running evals, with a registry of examples.</p>
+<div class="resource-tags"><span class="tag">Evals</span><span class="tag">Open source</span></div>
+<a class="resource-link" href="https://github.com/openai/evals" target="_blank" rel="noopener noreferrer" aria-label="Open source: OpenAI Evals (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+<article class="resource-card" data-type="Tool" data-search="tool vllm documentation vllm project high-throughput serving, pagedattention, quantization, and deployment guides for open models. inference serving">
+<div class="resource-top">
+<span class="type-badge" data-type="Tool">Tool</span>
+<span class="resource-time">docs</span>
+</div>
+<h3 class="resource-title">vLLM Documentation</h3>
+<p class="resource-source">vLLM Project</p>
+<p class="resource-desc">High-throughput serving, PagedAttention, quantization, and deployment guides for open models.</p>
+<div class="resource-tags"><span class="tag">Inference</span><span class="tag">Serving</span></div>
+<a class="resource-link" href="https://docs.vllm.ai/" target="_blank" rel="noopener noreferrer" aria-label="Open source: vLLM Documentation (opens in a new tab)"><span>Open source</span><span aria-hidden="true">↗</span></a>
+</article>
+</div>
+
+<div class="empty-state" id="emptyState" hidden>
+<strong>No sources match that.</strong>
+<span>Try a broader search, or clear the filters to see the full shelf.</span>
+<button class="btn btn-secondary btn-small" id="clearFilters" type="button">Clear filters</button>
+</div>
+</div>
+</section>
+
+<section class="section" id="reading-protocol">
+<div class="wrap">
+<header class="section-head">
+<div>
+<p class="kicker"><span class="idx">01</span> How to read this shelf</p>
+<h2>Read less. <em>Rebuild more.</em></h2>
+</div>
+<p class="lead">The goal is not to finish the shelf. It is to borrow a way of thinking, then test it against something you are building. Use the same three passes for a paper, a course, or a guide.</p>
+</header>
+<div class="protocol-grid">
+<article class="protocol-card">
+<span class="small-label">Pass 01 / Skim</span>
+<h3>Find the claim.</h3>
+<p>Read the abstract, introduction, figures, and conclusion first. Write the central claim in one sentence. If you cannot, you have not found the paper yet.</p>
+</article>
+<article class="protocol-card">
+<span class="small-label">Pass 02 / Rebuild</span>
+<h3>Follow the evidence.</h3>
+<p>Trace what was measured, against what baseline, on which examples. Note the assumption you would test first and the result you would expect to break.</p>
+</article>
+<article class="protocol-card">
+<span class="small-label">Pass 03 / Apply</span>
+<h3>Put it in your eval.</h3>
+<p>Turn the idea into one test case, one prompt change, or one lab experiment. A source has paid for itself when it changes what you measure.</p>
+</article>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-grid">
+<div class="footer-brand">
+<a class="brand" href="index.html" aria-label="Harness home">
+<span class="logo" aria-hidden="true">H</span>
+<span class="brand-name">Harness<small>Advanced AI learning</small></span>
+</a>
+<p>An independent, local-first field manual for advanced AI practice.</p>
+<p class="footer-motto">Read deeply. Build narrowly. Measure honestly.</p>
+</div>
+<nav class="footer-col" aria-label="Footer">
+<span class="footer-label">Explore</span>
+<a href="index.html">Home</a>
+<a href="method.html">The method</a>
+<a href="curriculum.html">Curriculum</a>
+<a href="capstone.html">Capstone</a>
+<a href="library.html">Library</a>
+<a href="notebook.html">Notebook</a>
+</nav>
+<div class="footer-col">
+<span class="footer-label">Colophon</span>
+<p>Static site. Zero dependencies. Progress and notes live in your browser.</p>
+<span class="footer-edition">Edition 01 · 2026</span>
+</div>
+</div>
+<div class="wrap footer-base">
+<span>© 2026 HARNESS</span>
+<span>Built for the long curve.</span>
+</div>
+</footer>
+</body>
+</html>
